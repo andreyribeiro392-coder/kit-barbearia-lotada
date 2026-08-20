@@ -1,0 +1,1 @@
+{"cleanUrls":true,"trailingSlash":false,"redirects":[{"source":"/admin","destination":"https://kit-barbearia-lotada.xtzadas.chatgpt.site/admin","permanent":false}],"headers":[{"source":"/(.*)","headers":[{"key":"X-Content-Type-Options","value":"nosniff"},{"key":"Referrer-Policy","value":"strict-origin-when-cross-origin"}]}]}
